@@ -12,7 +12,7 @@
 
 ### Problem
 
-Give an algorithm for the order-$s$ restricted isometry constant $\delta_s$ of an $m \times n$ matrix $A$. This is the smallest $\delta$ such that, for every $s$-sparse $x$,
+Give an algorithm for the restricted isometry constant $\delta_s$, of order $s$, of an $m \times n$ matrix $A$. This is the smallest $\delta$ such that, for every $s$-sparse $x$,
 
 $$(1-\delta)\lVert x \rVert_2^2 \le \lVert Ax \rVert_2^2 \le (1+\delta)\lVert x \rVert_2^2$$
 

@@ -12,7 +12,7 @@
 
 ### Problem
 
-This is exercise 7.2 of *Statistical Learning with Sparsity*. Show that the closest rank-$r$ matrix to $Z$ in the Frobenius norm is its truncated SVD (the Eckart–Young theorem).
+This is exercise 7.2 of *Statistical Learning with Sparsity*. Show that the closest matrix of rank $r$ to $Z$ in the Frobenius norm is its truncated SVD (the Eckart–Young theorem).
 
 ### Solution
 
@@ -124,7 +124,7 @@ $D_\tau$ reduces every singular value by $\tau$ and drops those that would becom
 
 ### Results
 
-"Samples per unknown" is the number of observed entries divided by $r(2n - r)$, the number of free parameters in a rank-$r$ matrix. Below 1, recovery is impossible. Times are for the final fit on a 14-core laptop.
+"Samples per unknown" is the number of observed entries divided by $r(2n - r)$, the number of free parameters in a matrix of rank $r$. Below 1, recovery is impossible. Times are for the final fit on a 14-core laptop.
 
 | r | f | Samples per unknown | RMSE | Recovered rank | Time (s) |
 |---|---|---|---|---|---|

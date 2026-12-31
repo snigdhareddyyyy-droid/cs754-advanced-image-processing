@@ -12,7 +12,7 @@
 
 ### Problem
 
-An $800 \times 900$ matrix $M = L + S$ is the sum of a rank-$r$ matrix and a sparse one, in which a fraction $f_s$ of the entries is nonzero, drawn from $N(0, 9)$. Recover both parts with the augmented Lagrangian method. For each $(r, f_s)$, estimate the probability of success over 15 trials. Success means a relative error of at most 0.001 in both $L$ and $S$.
+An $800 \times 900$ matrix $M = L + S$ is the sum of a matrix of rank $r$ and a sparse one, in which a fraction $f_s$ of the entries is nonzero, drawn from $N(0, 9)$. Recover both parts with the augmented Lagrangian method. For each $(r, f_s)$, estimate the probability of success over 15 trials. Success means a relative error of at most 0.001 in both $L$ and $S$.
 
 ### Solution
 
